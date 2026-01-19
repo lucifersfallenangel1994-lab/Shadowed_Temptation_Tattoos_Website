@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadowed Temptation Tattoos - Sign-up / Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Eagle+Lake&family=Manufacturing+Consent&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo"><img src="Shadowed_Temptation_Tattoos_business_logo.jpg"
+                alt="Shadowed Temptation Tattoos Logo"></div>
+        <button type="button" class="menu-button" id="menu-toggle">Menu</button>
+        <nav>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">The Summoning (Home)</a></li>
+                <li><a href="signup.html">Sign-up / Login</a></li>
+                <li><a href="vip.html">The Blood Pact (VIP) Membership</a></li>
+                <li><a href="about.html">The Artist (About)</a></li>
+                <li><a href="portfolio.html">The Gallery of the Fallen (Artist Portfolio)</a></li>
+                <li><a href="booking.html">Awaken Your Vision (Online Booking)</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="aftercare.html">Aftercare Scroll</a></li>
+                <li><a href="faq.html">The Grimoire (FAQs)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Embrace the Darkness</h1>
+            <p>Enter the Realm of Eternal Shadows</p>
+        </section>
+
+        <section class="section">
+            <h2>Enter the Shadows</h2>
+            <p>Don’t be left wandering in the dark! Sign up to become one of the privileged few who get the exclusive
+                scoop on
+                everything from the crypt. By joining, you'll be the first to witness new design drops and gain priority
+                access to my
+                calendar. Enter your details below and step further into the shadows.</p><br>
+            <form id="signup-form">
+                <div class="form-group">
+                    <label for="signup-name">Full Name:</label>
+                    <input type="text" id="signup-name" name="name" placeholder="First & Last Name" required>
+                    <br>
+                    <label for="signup-email">Email Address:</label>
+                    <input type="email" id="signup-email" name="email" placeholder="yourname@example.com" required>
+                    <br>
+                    <label for="signup-username">Username:</label>
+                    <input type="username" id="signup-username" name="username" placeholder="Username" required>
+                    <label for="signup-password">Create Password:</label>
+                    <input type="password" id="signup-password" name="password" placeholder="Password" required>
+                    <br>
+                    <label for="signup-confirm-password">Confirm Password:</label>
+                    <input type="password" id="signup-confirm-password" name="confirm-password"
+                        placeholder="Confirm Password" required>
+                </div>
+                <div class="gallery">
+                    <small><input type="checkbox" id="signup-newsletter" name="newsletter"></small>
+                    <label for="signup-newsletter">Subscribe to our newsletter for exclusive content</label>
+                    <small><input type="checkbox" id="signup-terms" name="terms" required></small>
+                    <label for="signup-terms">I agree to the <a href="terms-&-conditions.html">Terms &
+                            Conditions</a> and <a href="privacy-policy.html">Privacy Policy</a></label>
+                    <small><input type="checkbox" id="signup-age" name="age" required></small>
+                    <label for="signup-age">I confirm that I am at least 18 years old.</label>
+                    <small><input type="checkbox" id="signup-captcha" name="captcha" required></small>
+                    <label for="signup-captcha">I am not a robot</label>
+                </div>
+                <button type="submit">Enter the Shadows</button>
+            </form>
+        </section>
+
+        <section class="section">
+            <h2>Already a Member? Return to the Coven</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-username">Username:</label>
+                    <input type="username" id="login-username" name="username" required>
+                    <label for="login-password">Password:</label>
+                    <input type="password" id="login-password" name="password" required>
+                </div>
+                <button type="submit">Enter the Realm</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Fallen Angel's Dark Temptations&trade;. All rights reserved. | <a
+                href="privacy-policy.html">Privacy Policy</a> | <a href="terms-&-conditions.html">Terms & Conditions</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
